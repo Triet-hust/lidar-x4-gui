@@ -1,0 +1,5 @@
+# ROS 2 (rclpy, sensor_msgs) cài kèm ROS 2 Humble qua apt, không cài bằng pip
+numpy
+matplotlib
+scipy
+PyQt5        # hoặc thay bằng: PySide6

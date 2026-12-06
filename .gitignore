@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# dữ liệu đo / ảnh sinh ra khi chạy
+saved_graphs/
+step2_results/
+step5_results/
+analysis_plots/
+temp_runs/
